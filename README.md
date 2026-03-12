@@ -172,16 +172,3 @@ Key observations:
   cache operations themselves.
 
 ---
-
-## File layout
-
-```
-lru-cache/
-├── doc.go          # Package-level documentation
-├── lru.go          # Cache[K, V] — non-thread-safe implementation
-├── sync.go         # SyncCache[K, V] — mutex-wrapped thread-safe variant
-├── lru_test.go     # Unit tests (table-driven)
-├── example_test.go # Runnable godoc examples
-├── bench_test.go   # Performance benchmarks
-└── fuzz_test.go    # Fuzz tests
-```
